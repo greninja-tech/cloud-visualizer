@@ -1,0 +1,11 @@
+/* style.qss – tweak as you like */
+QWidget {
+  font-size: 14px;
+}
+QPushButton {
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+QListWidget {
+  border: 1px solid #ccc;
+}
